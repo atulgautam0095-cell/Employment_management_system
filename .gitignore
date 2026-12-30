@@ -1,0 +1,7 @@
+# Eclipse generated files
+.classpath
+.settings/
+
+# Build output
+bin/
+target/
